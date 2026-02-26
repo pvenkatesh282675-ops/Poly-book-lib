@@ -126,7 +126,7 @@ explore even more and more...
 Installation
 
     Clone the Repo:
-    > git clone https://github.com/suraj-repositories/Poly-book-lib.git
+    > git clone https://github.com/pvenkatesh282675-ops/Poly-book-lib.git
     > cd Poly-book-lib
     > composer install or composer update
     > cp .env.example .env
